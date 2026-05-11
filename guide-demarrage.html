@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <title>EasyBooth — Guide de démarrage</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap');
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: #fff;
+      color: #1a1a1a;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    @page { size: A4; margin: 15mm 15mm 15mm 15mm; }
+    @media print {
+      .no-print { display: none; }
+      body { font-size: 12px; }
+    }
+
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 40px;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 3px solid #0078D4;
+      padding-bottom: 16px;
+      margin-bottom: 28px;
+    }
+    .logo { font-size: 26px; font-weight: 800; color: #1a1a1a; }
+    .logo span { color: #0078D4; }
+    .header-sub { font-size: 11px; color: #888; text-align: right; }
+
+    /* Titre principal */
+    h1 {
+      font-size: 22px; font-weight: 800;
+      color: #0078D4; margin-bottom: 6px;
+    }
+    .intro {
+      font-size: 13px; color: #555;
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #eee;
+    }
+
+    /* Étapes */
+    .step {
+      display: flex; gap: 18px;
+      margin-bottom: 24px;
+      page-break-inside: avoid;
+    }
+    .step-num {
+      flex-shrink: 0;
+      width: 36px; height: 36px;
+      background: #0078D4; color: white;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 15px; font-weight: 800;
+      margin-top: 2px;
+    }
+    .step-content h2 {
+      font-size: 14px; font-weight: 800;
+      color: #1a1a1a; margin-bottom: 6px;
+    }
+    .step-content p { color: #444; margin-bottom: 6px; }
+    .step-content ul {
+      padding-left: 18px; color: #444;
+    }
+    .step-content ul li { margin-bottom: 3px; }
+
+    /* Tip box */
+    .tip {
+      background: #EFF6FF;
+      border-left: 4px solid #0078D4;
+      border-radius: 0 6px 6px 0;
+      padding: 10px 14px;
+      margin: 8px 0;
+      font-size: 12px; color: #1a4a7a;
+    }
+    .tip strong { font-weight: 700; }
+
+    .warning {
+      background: #FFF8E1;
+      border-left: 4px solid #FFA000;
+      border-radius: 0 6px 6px 0;
+      padding: 10px 14px;
+      margin: 8px 0;
+      font-size: 12px; color: #5a3e00;
+    }
+
+    /* Tableau admin */
+    .config-table {
+      width: 100%; border-collapse: collapse;
+      margin: 10px 0; font-size: 12px;
+    }
+    .config-table th {
+      background: #0078D4; color: white;
+      padding: 7px 10px; text-align: left;
+      font-weight: 700;
+    }
+    .config-table td {
+      padding: 7px 10px;
+      border-bottom: 1px solid #eee;
+      vertical-align: top;
+    }
+    .config-table tr:nth-child(even) td { background: #f8f9fa; }
+
+    /* Badge */
+    .badge {
+      display: inline-block;
+      background: #0078D4; color: white;
+      padding: 2px 8px; border-radius: 999px;
+      font-size: 11px; font-weight: 700;
+    }
+    .badge.green { background: #2e7d32; }
+    .badge.orange { background: #e65100; }
+
+    /* Section titre */
+    .section-title {
+      font-size: 11px; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 1.5px;
+      color: #0078D4; margin: 24px 0 14px;
+      padding-bottom: 4px;
+      border-bottom: 2px solid #EFF6FF;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid #eee;
+      display: flex; justify-content: space-between;
+      font-size: 11px; color: #999;
+    }
+
+    /* Bouton print */
+    .print-btn {
+      display: block;
+      margin: 20px auto;
+      padding: 12px 32px;
+      background: #0078D4; color: white;
+      border: none; border-radius: 8px;
+      font-size: 14px; font-weight: 700;
+      cursor: pointer; font-family: inherit;
+    }
+    .print-btn:hover { background: #1e90ff; }
+
+    /* Hotzone illustration */
+    .hotzone-box {
+      display: inline-block;
+      border: 2px solid #0078D4;
+      border-radius: 8px;
+      padding: 8px 14px;
+      background: #f0f8ff;
+      font-size: 12px;
+      margin: 6px 0;
+      color: #1a4a7a;
+    }
+  </style>
+</head>
+<body>
+
+<div class="page">
+
+  <button class="print-btn no-print" onclick="window.print()">📄 Enregistrer en PDF</button>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="logo">Easy<span>Booth</span></div>
+    <div class="header-sub">Guide de démarrage rapide<br/>Version 1.0</div>
+  </div>
+
+  <h1>Guide de démarrage</h1>
+  <p class="intro">Bienvenue dans EasyBooth — votre logiciel photobooth professionnel pour Windows. Suivez ces étapes pour être opérationnel en moins de 10 minutes.</p>
+
+  <!-- INSTALLATION -->
+  <div class="section-title">1 — Installation &amp; Activation</div>
+
+  <div class="step">
+    <div class="step-num">1</div>
+    <div class="step-content">
+      <h2>Installez EasyBooth</h2>
+      <p>Double-cliquez sur <strong>EasyBooth-Setup.exe</strong> reçu par email et suivez l'assistant d'installation. Un raccourci EasyBooth est créé sur votre Bureau.</p>
+      <div class="tip"><strong>Système requis :</strong> Windows 10 ou 11 (64 bits), 4 Go RAM minimum, écran tactile recommandé.</div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-num">2</div>
+    <div class="step-content">
+      <h2>Activez votre licence</h2>
+      <p>Au premier lancement, EasyBooth affiche un écran d'activation. Collez la <strong>clé de licence</strong> reçue dans votre email de confirmation, puis cliquez <strong>"Activer EasyBooth"</strong>.</p>
+      <div class="tip"><strong>Pas de clé ?</strong> Vérifiez vos spams. La clé est envoyée instantanément après l'achat depuis <strong>noreply@lemonsqueezy.com</strong>.</div>
+      <div class="warning"><strong>Important :</strong> Une connexion internet est requise uniquement lors de la première activation. Ensuite, EasyBooth fonctionne entièrement hors-ligne.</div>
+    </div>
+  </div>
+
+  <!-- CONFIGURATION -->
+  <div class="section-title">2 — Configuration de votre événement</div>
+
+  <div class="step">
+    <div class="step-num">3</div>
+    <div class="step-content">
+      <h2>Accéder au panel Admin</h2>
+      <p>EasyBooth démarre automatiquement en mode kiosque plein écran. Pour accéder aux paramètres :</p>
+      <div class="hotzone-box">
+        👆 Maintenez appuyé <strong>3 secondes</strong> dans le <strong>coin supérieur droit</strong> de l'écran
+      </div>
+      <p style="margin-top:8px;">Le panel Admin s'ouvre. Cliquez <strong>"Fermer"</strong> pour revenir à l'accueil sans sauvegarder, ou <strong>"✔ Enregistrer"</strong> pour sauvegarder vos modifications.</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-num">4</div>
+    <div class="step-content">
+      <h2>Paramétrez votre événement</h2>
+      <table class="config-table">
+        <tr><th>Réglage</th><th>Description</th></tr>
+        <tr><td><strong>Nom de l'événement</strong></td><td>Apparaît sur les photos et dans les statistiques d'impression</td></tr>
+        <tr><td><strong>Texte d'accueil</strong></td><td>Message affiché sur l'écran d'attente (ex: "Touchez pour commencer !")</td></tr>
+        <tr><td><strong>Ligne 1 / Ligne 2</strong></td><td>Texte gravé en bas de chaque photo finale</td></tr>
+        <tr><td><strong>Mode caméra</strong></td><td><span class="badge">Webcam</span> pour caméra USB, <span class="badge orange">Canon</span> pour reflex Canon branché en USB</td></tr>
+        <tr><td><strong>Format d'impression</strong></td><td>Solo (10×15), Duo (portrait), Trio (bandelette 2×6")</td></tr>
+        <tr><td><strong>Cadre overlay</strong></td><td>PNG transparent à superposer sur les photos (déposez vos fichiers dans <em>Templates/Cadres/</em>)</td></tr>
+        <tr><td><strong>Vidéo d'accueil</strong></td><td>Vidéo diffusée en boucle sur l'écran d'attente (déposez dans <em>Templates/Videos/</em>)</td></tr>
+        <tr><td><strong>Partage QR code</strong></td><td>Cochez pour afficher un QR code après chaque photo — les invités scannent pour recevoir leur photo sur leur smartphone</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- CAMÉRA -->
+  <div class="section-title">3 — Connexion de la caméra</div>
+
+  <div class="step">
+    <div class="step-num">5</div>
+    <div class="step-content">
+      <h2>Webcam USB</h2>
+      <p>Branchez votre webcam, sélectionnez <strong>Webcam</strong> dans le mode caméra et enregistrez. Compatible avec toutes les webcams USB reconnues par Windows.</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-num">6</div>
+    <div class="step-content">
+      <h2>Reflex Canon (DSLR)</h2>
+      <ul>
+        <li>Branchez votre Canon en USB</li>
+        <li>Allumez l'appareil et réglez-le en mode <strong>Av (priorité ouverture)</strong></li>
+        <li>Dans l'admin, sélectionnez <strong>Canon</strong> comme mode caméra</li>
+        <li>Enregistrez — la prévisualisation live démarre automatiquement</li>
+      </ul>
+      <div class="tip">Compatible : EOS 600D, 650D, 700D, 750D, 800D, 90D, R-series et la majorité des reflex Canon des 10 dernières années.</div>
+    </div>
+  </div>
+
+  <!-- PARTAGE QR -->
+  <div class="section-title">4 — Partage photo par QR code (sans internet)</div>
+
+  <div class="step">
+    <div class="step-num">7</div>
+    <div class="step-content">
+      <h2>Activer le hotspot Wi-Fi sur votre PC</h2>
+      <p>Le QR code fonctionne via un réseau Wi-Fi local entre votre PC et les smartphones de vos invités :</p>
+      <ul>
+        <li>Allez dans <strong>Paramètres Windows → Réseau → Point d'accès mobile</strong></li>
+        <li>Activez le partage de connexion Wi-Fi</li>
+        <li>Les invités se connectent à ce réseau depuis leur téléphone</li>
+        <li>Dans l'admin EasyBooth, cochez <strong>"Activer le partage QR"</strong></li>
+      </ul>
+      <div class="tip">Après chaque photo, un QR code apparaît en bas à droite de l'écran résultat. Les invités scannent et la photo se télécharge directement — <strong>aucun internet requis</strong>.</div>
+    </div>
+  </div>
+
+  <!-- IMPRESSION -->
+  <div class="section-title">5 — Impression</div>
+
+  <div class="step">
+    <div class="step-num">8</div>
+    <div class="step-content">
+      <h2>Configurer l'impression</h2>
+      <ul>
+        <li>Cochez <strong>"Activer l'impression"</strong> dans l'admin</li>
+        <li>Sélectionnez votre imprimante dans la liste</li>
+        <li>Mode <strong>Windows</strong> pour les vraies impressions</li>
+        <li>Définissez un quota ou laissez en <strong>illimité</strong></li>
+      </ul>
+      <p style="margin-top:6px;">Sur l'écran résultat, le bouton <strong>"Imprimer"</strong> apparaît et permet de choisir le nombre de copies.</p>
+    </div>
+  </div>
+
+  <!-- OÙ SONT LES PHOTOS -->
+  <div class="section-title">6 — Où sont enregistrées les photos ?</div>
+
+  <div class="step">
+    <div class="step-num">9</div>
+    <div class="step-content">
+      <h2>Dossier des photos</h2>
+      <p>Toutes les photos sont automatiquement sauvegardées dans :</p>
+      <div class="hotzone-box" style="font-family:Consolas, monospace;">
+        Documents\EasyBooth\[Nom de l'événement]\[Date]\
+      </div>
+      <p style="margin-top:8px;">Chaque session crée un sous-dossier avec les captures brutes et les photos finales composées.</p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div>EasyBooth v1.0 — easybooth.pro</div>
+    <div>Support : contact@easybooth.pro</div>
+  </div>
+
+</div>
+
+<script>
+  // Auto-print si paramètre ?print dans l'URL
+  if (window.location.search.includes('print')) window.print();
+</script>
+
+</body>
+</html>

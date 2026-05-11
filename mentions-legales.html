@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mentions légales — EasyBooth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0d0d0d; --bg2: #141414; --bg3: #1a1a1a;
+      --border: #2a2a2a; --blue: #0078D4; --blue-light: #1e90ff;
+      --text: #f0f0f0; --muted: #888;
+    }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: var(--bg); color: var(--text);
+      line-height: 1.7;
+    }
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 5%; height: 64px;
+      background: rgba(13,13,13,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-logo { font-size: 1.3rem; font-weight: 800; text-decoration: none; color: var(--text); }
+    .nav-logo span { color: var(--blue-light); }
+    .nav-back {
+      font-size: 0.85rem; color: var(--muted);
+      text-decoration: none; transition: color .2s;
+    }
+    .nav-back:hover { color: var(--text); }
+
+    .page {
+      max-width: 760px; margin: 0 auto;
+      padding: 100px 5% 80px;
+    }
+    h1 {
+      font-size: 2rem; font-weight: 800;
+      margin-bottom: 8px; letter-spacing: -0.5px;
+    }
+    .last-update {
+      font-size: 0.82rem; color: var(--muted);
+      margin-bottom: 48px;
+    }
+
+    .section {
+      margin-bottom: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section:last-child { border-bottom: none; }
+    h2 {
+      font-size: 1rem; font-weight: 700;
+      color: var(--blue-light);
+      text-transform: uppercase; letter-spacing: 1px;
+      margin-bottom: 16px;
+    }
+    p { font-size: 0.92rem; color: #ccc; margin-bottom: 10px; }
+    strong { color: var(--text); font-weight: 600; }
+    a { color: var(--blue-light); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    table {
+      width: 100%; border-collapse: collapse;
+      font-size: 0.88rem; margin-top: 8px;
+    }
+    td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      color: #ccc;
+    }
+    td:first-child { color: var(--muted); width: 40%; }
+    tr:last-child td { border-bottom: none; }
+
+    footer {
+      background: var(--bg); border-top: 1px solid var(--border);
+      padding: 32px 5%; text-align: center;
+    }
+    footer .footer-logo { font-size: 1.1rem; font-weight: 800; margin-bottom: 8px; }
+    footer .footer-logo span { color: var(--blue-light); }
+    footer p { font-size: 0.8rem; color: var(--muted); }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="/" class="nav-logo">Easy<span>Booth</span></a>
+    <a href="/" class="nav-back">← Retour à l'accueil</a>
+  </nav>
+
+  <div class="page">
+
+    <h1>Mentions légales</h1>
+    <p class="last-update">Dernière mise à jour : mai 2025</p>
+
+    <!-- ÉDITEUR -->
+    <div class="section">
+      <h2>Éditeur du site</h2>
+      <table>
+        <tr><td>Société</td><td><strong>SAS Loosewinlearn</strong></td></tr>
+        <tr><td>Responsable de la publication</td><td>GACZYNSKI Pierre-Antoine</td></tr>
+        <tr><td>Forme juridique</td><td>SAS (Société par Actions Simplifiée)</td></tr>
+        <tr><td>Capital social</td><td>5 000 €</td></tr>
+        <tr><td>RCS</td><td>Cusset B 977 620 129</td></tr>
+        <tr><td>Adresse</td><td>12 rue du bourg, 03800 Bègues, France</td></tr>
+        <tr><td>Téléphone</td><td><a href="tel:+33786231035">07 86 23 10 35</a></td></tr>
+        <tr><td>Email</td><td><a href="mailto:contact@easybooth.pro">contact@easybooth.pro</a></td></tr>
+      </table>
+    </div>
+
+    <!-- HÉBERGEUR -->
+    <div class="section">
+      <h2>Hébergement</h2>
+      <table>
+        <tr><td>Hébergeur</td><td><strong>GitHub, Inc.</strong></td></tr>
+        <tr><td>Service</td><td>GitHub Pages</td></tr>
+        <tr><td>Adresse</td><td>88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis</td></tr>
+        <tr><td>Site</td><td><a href="https://pages.github.com" target="_blank">pages.github.com</a></td></tr>
+      </table>
+    </div>
+
+    <!-- PROPRIÉTÉ INTELLECTUELLE -->
+    <div class="section">
+      <h2>Propriété intellectuelle</h2>
+      <p>Le logiciel EasyBooth, son code source, son interface, ses visuels et l'ensemble du contenu de ce site sont la propriété exclusive de <strong>SAS Loosewinlearn</strong>.</p>
+      <p>Toute reproduction, distribution ou utilisation sans autorisation écrite préalable est strictement interdite.</p>
+    </div>
+
+    <!-- DONNÉES PERSONNELLES -->
+    <div class="section">
+      <h2>Données personnelles</h2>
+      <p>Le site easybooth.pro ne collecte aucune donnée personnelle de navigation. La vente du logiciel est traitée par <strong>Lemon Squeezy</strong> (Merchant of Record), qui gère les paiements, la facturation et la TVA conformément au RGPD.</p>
+      <p>Pour toute demande relative à vos données personnelles dans le cadre d'un achat, contactez : <a href="mailto:contact@easybooth.pro">contact@easybooth.pro</a></p>
+    </div>
+
+    <!-- RESPONSABILITÉ -->
+    <div class="section">
+      <h2>Limitation de responsabilité</h2>
+      <p>EasyBooth est un logiciel fourni "tel quel". SAS Loosewinlearn ne saurait être tenu responsable de tout dommage direct ou indirect résultant de l'utilisation du logiciel, d'une interruption de service ou d'une incompatibilité matérielle.</p>
+    </div>
+
+    <!-- DROIT APPLICABLE -->
+    <div class="section">
+      <h2>Droit applicable</h2>
+      <p>Les présentes mentions légales sont soumises au droit français. En cas de litige, les tribunaux compétents sont ceux du ressort de <strong>Cusset (03)</strong>, sauf disposition légale contraire.</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <div class="footer-logo">Easy<span>Booth</span></div>
+    <p style="margin-top:8px;">
+      <a href="/">Accueil</a>
+      &nbsp;·&nbsp;
+      <a href="/mentions-legales.html">Mentions légales</a>
+      &nbsp;·&nbsp;
+      <a href="mailto:contact@easybooth.pro">contact@easybooth.pro</a>
+    </p>
+  </footer>
+
+</body>
+</html>
